@@ -22,3 +22,7 @@ The spectrum of the mixed signals, illustrated below, shows that the frequencies
 
 ![image](https://github.com/22569596/Skripsie/assets/88770560/616cfeaf-3088-4913-a345-883db7b15920)
 
+The speed of the vehicle can be obtained from the following equation,
+
+![image](https://github.com/22569596/Skripsie/assets/88770560/62cc6fcf-6ff7-48d8-9f0c-3d82e04329d6)
+
