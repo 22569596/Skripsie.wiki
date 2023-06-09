@@ -11,3 +11,7 @@ A radar works by transmitter a signal through the air, the signal is then incide
 The radar equation forms as a basis for designing and understanding a radar. Rmax is the max distance a radar can detect a object, Pt is the transmit power of the radar, Ae is the reflectivity of the object, sigma is the effective area of the object (depends on the object size and material), lambda is the radars transmitted signals wavelength and Smin is the minimum detectable signal level.
 
 ![image](https://github.com/22569596/Skripsie/assets/88770560/c1286475-d9e1-43c0-a694-63112798144e)
+
+**CW Doppler Radar**
+
+![image](https://github.com/22569596/Skripsie/assets/88770560/b6303c66-ffe6-4595-b5a5-34da461feb87)
